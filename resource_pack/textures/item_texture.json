@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "nova",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "nova_pulse_rifle": {
+      "textures": "textures/items/blaze_rod"
+    },
+    "nova_datapad": {
+      "textures": "textures/items/book"
+    }
+  }
+}
