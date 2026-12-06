@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "PROJECT NOVA | Resources",
+    "description": "NOVA items and language resources",
+    "uuid": "2d8f7c31-8f22-4c8a-9e51-2b7c2a3d2201",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "2d8f7c31-8f22-4c8a-9e51-2b7c2a3d2202",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}
