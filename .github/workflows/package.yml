@@ -1,0 +1,31 @@
+name: Package Minecraft Add-on
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'behavior_pack/**'
+      - 'resource_pack/**'
+      - '.github/workflows/package.yml'
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build mcaddon archive
+        run: |
+          mkdir -p dist
+          cd behavior_pack
+          zip -qr ../dist/PROJECT_NOVA_BP.mcpack .
+          cd ../resource_pack
+          zip -qr ../dist/PROJECT_NOVA_RP.mcpack .
+          cd ..
+          mkdir -p bundle
+          cp dist/PROJECT_NOVA_BP.mcpack bundle/
+          cp dist/PROJECT_NOVA_RP.mcpack bundle/
+          cd bundle
+          zip -qr ../dist/PROJECT_NOVA.mcaddon .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PROJECT_NOVA-mcaddon
+          path: dist/PROJECT_NOVA.mcaddon
