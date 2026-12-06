@@ -1,10 +1,22 @@
 # PROJECT NOVA
 
-A science-fiction Minecraft Bedrock Edition add-on targeting Minecraft 26.30.
+Научно-фантастический аддон для Minecraft Bedrock Edition. Целевая версия проекта: 26.30.
 
-## Packs
-- `behavior_pack/` — gameplay logic and entities.
-- `resource_pack/` — item textures, language, and client resources.
+## Уже добавлено
+- Behavior Pack и Resource Pack с manifest-файлами.
+- Импульсная винтовка с попаданием по цели перед игроком.
+- Планшет NOVA со статистикой игрока.
+- Опыт, уровни и счётчик устранённых мобов.
+- Враждебный моб «Страж NOVA».
+- Рецепты винтовки и планшета.
+- Русская и английская локализации.
+- GitHub Actions для упаковки файла .mcaddon.
 
-## Status
-Initial project scaffold. Compatibility with the exact Minecraft 26.30 Script API must be verified in-game before release.
+## Сборка
+Открой вкладку Actions репозитория и запусти workflow **Package Minecraft Add-on** через **Run workflow**. После завершения скачай артефакт PROJECT_NOVA-mcaddon.
+
+## Установка на Android
+Скачай .mcaddon и открой его через Minecraft. В настройках мира включи Behavior Pack и Resource Pack. Если установленная сборка требует экспериментальные функции для Script API, включи их.
+
+## Важно
+Это ранняя сборка. Совместимость зависимостей Script API и компонентов нужно проверить на точной retail-сборке Minecraft 26.30. Страж пока использует текстуру стандартного зомби; уникальная модель и текстуры ещё не готовы.
