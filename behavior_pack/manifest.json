@@ -45,6 +45,14 @@
     {
       "module_name": "@minecraft/server-ui",
       "version": "2.0.0"
+    },
+    {
+      "uuid": "2d8f7c31-8f22-4c8a-9e51-2b7c2a3d2201",
+      "version": [
+        0,
+        1,
+        0
+      ]
     }
   ]
 }
